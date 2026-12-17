@@ -16,6 +16,7 @@ This product is designed to open to any Geocoding service. Based on it,
   - [Nominatim Search](http://open.mapquestapi.com/nominatim/)
   - [Open Geocoding](http://open.mapquestapi.com/geocoding/)
 + [OpenCage](https://opencagedata.com/api)
++ [Mapricot](https://mapricot.com/docs/geocoding/)
 + HERE
   - [Geocoder API](https://developer.here.com/documentation/geocoder/dev_guide/topics/quick-start-geocode.html)
   - [Geocoding and Search API](https://developer.here.com/documentation/geocoding-search-api/dev_guide/index.html)
@@ -33,6 +34,8 @@ This product is designed to open to any Geocoding service. Based on it,
 + [Baidu Map](https://lbsyun.baidu.com/index.php?title=webapi/guide/webservice-geocoding)
 
 clients are implemented in ~50 LoC each.
+
+Mapricot uses a server API key with the geocoding scope (set `MAPRICOT_API_KEY` in your environment). Applications displaying results should follow the [Mapricot data-source attribution guidelines](https://mapricot.com/docs/attribution/).
 
 It allows you to switch from one service to another by changing only 1 line, or enjoy all the free quota (requests/sec, day, month...) from them at the same time. Just like this.
 
@@ -54,6 +57,7 @@ import (
 	"github.com/codingsince1985/geo-golang/here"
 	"github.com/codingsince1985/geo-golang/locationiq"
 	"github.com/codingsince1985/geo-golang/mapbox"
+	"github.com/codingsince1985/geo-golang/mapricot"
 	"github.com/codingsince1985/geo-golang/mapquest/nominatim"
 	"github.com/codingsince1985/geo-golang/mapquest/open"
 	"github.com/codingsince1985/geo-golang/mapzen"
@@ -90,6 +94,9 @@ func ExampleGeocoder() {
 
 	fmt.Println("OpenCage Data")
 	try(opencage.Geocoder(os.Getenv("OPENCAGE_API_KEY")))
+
+	fmt.Println("Mapricot API")
+	try(mapricot.Geocoder(os.Getenv("MAPRICOT_API_KEY")))
 
 	fmt.Println("HERE API")
 	try(here.Geocoder(os.Getenv("HERE_APP_ID"), os.Getenv("HERE_APP_CODE"), radius))
