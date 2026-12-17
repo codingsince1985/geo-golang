@@ -18,6 +18,7 @@ import (
 	"github.com/codingsince1985/geo-golang/mapbox"
 	"github.com/codingsince1985/geo-golang/mapquest/nominatim"
 	"github.com/codingsince1985/geo-golang/mapquest/open"
+	"github.com/codingsince1985/geo-golang/mapricot"
 	"github.com/codingsince1985/geo-golang/mapzen"
 	"github.com/codingsince1985/geo-golang/opencage"
 	"github.com/codingsince1985/geo-golang/openstreetmap"
@@ -54,6 +55,9 @@ func ExampleGeocoder() {
 
 	fmt.Println("OpenCage Data")
 	try(opencage.Geocoder(os.Getenv("OPENCAGE_API_KEY")))
+
+	fmt.Println("Mapricot API")
+	try(mapricot.Geocoder(os.Getenv("MAPRICOT_API_KEY")))
 
 	fmt.Println("HERE Geocoder API")
 	try(here.Geocoder(os.Getenv("HERE_APP_ID"), os.Getenv("HERE_APP_CODE"), radius))
