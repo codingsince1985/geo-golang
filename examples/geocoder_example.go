@@ -56,8 +56,6 @@ func ExampleGeocoder() {
 	fmt.Println("OpenCage Data")
 	try(opencage.Geocoder(os.Getenv("OPENCAGE_API_KEY")))
 
-	// Sample output uses Who's On First (https://whosonfirst.org/docs/licenses/) and
-	// OpenAddresses (https://openaddresses.io).
 	fmt.Println("Mapricot API")
 	try(mapricot.Geocoder(os.Getenv("MAPRICOT_API_KEY")))
 

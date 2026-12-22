@@ -186,8 +186,6 @@ func tryOnlyFRData(geocoder geo.Geocoder) {
 
 ```
 ### Result
-Mapricot sample data: [Who's On First](https://whosonfirst.org/docs/licenses/) (forward) and [OpenAddresses](https://openaddresses.io) (reverse).
-
 ```
 Google Geocoding API
 Melbourne VIC location is (-37.813611, 144.963056)
