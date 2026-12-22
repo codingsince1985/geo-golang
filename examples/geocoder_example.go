@@ -56,6 +56,8 @@ func ExampleGeocoder() {
 	fmt.Println("OpenCage Data")
 	try(opencage.Geocoder(os.Getenv("OPENCAGE_API_KEY")))
 
+	// Sample output uses Who's On First (https://whosonfirst.org/docs/licenses/) and
+	// OpenAddresses (https://openaddresses.io).
 	fmt.Println("Mapricot API")
 	try(mapricot.Geocoder(os.Getenv("MAPRICOT_API_KEY")))
 
@@ -136,6 +138,13 @@ func ExampleGeocoder() {
 	// Detailed address: &geo.Address{FormattedAddress:"Melbourne's GPO, Postal Lane, Melbourne VIC 3000, Australia",
 	// 	Street:"Postal Lane", HouseNumber:"", Suburb:"Melbourne (3000)", Postcode:"3000", State:"Victoria",
 	// 	StateDistrict:"", County:"City of Melbourne", Country:"Australia", CountryCode:"AU", City:"Melbourne"}
+	//
+	// Mapricot API
+	// Melbourne VIC location is (-37.825071, 144.978682)
+	// Address of (-37.813611,144.963056) is 206 Elizabeth Street, Melbourne, VIC, Australia
+	// Detailed address: &geo.Address{FormattedAddress:"206 Elizabeth Street, Melbourne, VIC, Australia",
+	// 	Street:"Elizabeth Street", HouseNumber:"206", Suburb:"", Postcode:"", State:"Victoria", StateCode:"VIC",
+	// 	StateDistrict:"", County:"", Country:"Australia", CountryCode:"AU", City:"Melbourne"}
 	//
 	// HERE Geocoder API
 	// Melbourne VIC location is (-37.817530, 144.967150)
