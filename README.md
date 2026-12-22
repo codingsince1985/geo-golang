@@ -35,8 +35,6 @@ This product is designed to open to any Geocoding service. Based on it,
 
 clients are implemented in ~50 LoC each.
 
-Mapricot uses a server API key with the geocoding scope (set `MAPRICOT_API_KEY` in your environment). Applications displaying results should follow the [Mapricot data-source attribution guidelines](https://mapricot.com/docs/attribution/).
-
 It allows you to switch from one service to another by changing only 1 line, or enjoy all the free quota (requests/sec, day, month...) from them at the same time. Just like this.
 
 ```go
